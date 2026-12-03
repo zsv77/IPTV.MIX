@@ -439,7 +439,7 @@ http://tv.ttk.mx:9043
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,Русский роман
 http://tv.ttk.mx:9042
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,Настоящее страшное телевидение
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,НСТ
 http://tv.ttk.mx:9057
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,TV XXI
@@ -472,10 +472,10 @@ http://tv.ttk.mx:9193
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,Киномикс
 http://tv.ttk.mx:9199
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,А1
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,Аmedia 1
 http://tv.ttk.mx:9155
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,А2
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,Аmedia 2
 http://tv.ttk.mx:9156
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,TV1000
