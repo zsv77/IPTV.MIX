@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one/EPG"
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz"
 
 
 #EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/983.png" tvg-id="Первый канал HD",ПЕРВЫЙ КАНАЛ HD
