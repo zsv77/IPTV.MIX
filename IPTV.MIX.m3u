@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/Lorax121/epg_v2/main/data/epg2.xml.gz,https://rostelekom-cdn.sbs/xmltv.php?username=36075019&password=1547236206"
+#EXTM3U url-tvg="https://epgx.net/epg.xml.gz,https://rostelekom-cdn.sbs/xmltv.php?username=36075019&password=1547236206"
 
 
 #EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/983.png" tvg-id="Первый канал HD",ПЕРВЫЙ КАНАЛ HD
