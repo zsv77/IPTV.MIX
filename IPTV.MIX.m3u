@@ -399,20 +399,23 @@ http://185.23.80.23:8080/DumaTV/index.m3u8
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/3357.png",МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
 http://tv.ttk.mx:9169
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/3357.png" ,МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
-http://195.64.140.147:10078/78
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1620.png",КОМЕДИЯ
-http://tv.ttk.mx:9050
-
 #EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1570.png",РУССКИЙ ДЕТЕКТИВ
 http://176.113.48.221:8986/45
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1570.png",РУССКИЙ ДЕТЕКТИВ
 http://tv.ttk.mx:9051
 
-#EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1570.png",РУССКИЙ ДЕТЕКТИВ
-https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/994.png",РУССКИЙ БЕСТСЕЛЛЕР
+http://tv.ttk.mx:9043
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/401.png",РУССКИЙ РОМАН
+http://vod.tuva.ru/rusroman/index.m3u8
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/53.png",РУССКИЙ ИЛЛЮЗИОН
+http://tv.ttk.mx:9027
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1620.png",КОМЕДИЯ
+http://tv.ttk.mx:9050
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1037.png",КИНО ТВ
 http://tv.ttk.mx:9046
@@ -423,20 +426,11 @@ http://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/2834.png",КИНОПОКАЗ
 http://tv.ttk.mx:9150
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/53.png",РУССКИЙ ИЛЛЮЗИОН
-http://tv.ttk.mx:9027
-
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/2754.png",ИЛЛЮЗИОН+
 http://tv.ttk.mx:9028
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/352.png",ЕВРОКИНО
 http://tv.ttk.mx:9030
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/994.png",РУССКИЙ БЕСТСЕЛЛЕР
-http://tv.ttk.mx:9043
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/401.png",РУССКИЙ РОМАН
-http://vod.tuva.ru/rusroman/index.m3u8
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/518.png",НСТ
 http://tv.ttk.mx:9057
@@ -474,9 +468,6 @@ http://tv.ttk.mx:9193
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/644.png",КИНОМИКС
 http://tv.ttk.mx:9199
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/644.png",КИНОМИКС
-http://93.170.254.17/Kinomiks/index.m3u8
-
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1371.png",AMEDIA 1
 http://tv.ttk.mx:9155
 
@@ -492,17 +483,23 @@ http://tv.ttk.mx:9182
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/267.png",VIJU TV1000 РУССКОЕ
 http://tv.ttk.mx:9183
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2041.png",НТВ ХИТ
-https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
-
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2827.png",ТЕАТР
 http://tv.ttk.mx:9061
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/9069.png",SCREAM HD
 http://88.218.242.237:8001/Scream_HD
 
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,VESNA
+http://88.218.242.237:8001/Romance_HD
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,9-1-1
+http://88.218.242.237:8001/Suspense_HD
+
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/7901.png",DETECTIVEJAM HD
 http://88.218.242.237:8001/DetectiveJam_HD
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,KINOMAN
+http://88.218.242.237:8001/kinoman
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,ПАТРИОТ
 http://vipl.one/hls/4rfv5je97z/2070.m3u8
@@ -515,9 +512,6 @@ http://45.11.139.43:8555/vremya/index.m3u8
 
 #EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/3328.png" ,STAR CINEMA
 https://dash2.antik.sk/live/test_star_cinema_atktv/playlist.m3u8
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1754.png",НТВ СЕРИАЛ
-https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo/sovkino.png" ,СОВЕТСКОЕ КИНО
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
