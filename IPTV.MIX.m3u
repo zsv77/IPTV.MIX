@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://epgx.net/epg.xml.gz,https://rostelekom-cdn.sbs/xmltv.php?username=36075019&password=1547236206"
+#EXTM3U url-tvg="http://epg.one/epg2.xml.gz,https://rostelekom-cdn.sbs/xmltv.php?username=36075019&password=1547236206"
 
 
 #EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/983.png" tvg-id="Первый канал HD",ПЕРВЫЙ КАНАЛ HD
@@ -697,19 +697,19 @@ http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/TV12_GUDAUTA.png" ,TV12 GUDAUTA
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/TV12_GUDAUTA.png" tvg-id="7",TV12 GUDAUTA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://185.221.213.254:8080/Mafia2/index.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/TVSeries.png" tvg-id="no_epg_cinema",TV SERIES
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/TVSeries.png" tvg-id="8",TV SERIES
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd258.okcdn.ru/playback/4212830514154?stkn=3-5AxYkRTClGxxwNYsB-PosDfNMu_Z8wVCxKPRiA5P1eG-dXv3IyUKjRPAmaGd92HY3VjEPNPE4&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINO777.png" tvg-id="no_epg_cinema",KINO777
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINO777.png" tvg-id="3",KINO777
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://hls.goodgame.ru/hls/219255.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/FMC.png" tvg-id="no_epg_cinema",FMC
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/FMC.png" tvg-id="8",FMC
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd69.okcdn.ru/playback/3780958366657?stkn=QkbWCnARWe2BdgDd2ZlIsACtDwpqkYXvX5avvzYaOvFMLx0UvcPKLeTbLVWs99SwkzSDsjYLt-I&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
