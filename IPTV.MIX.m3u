@@ -380,11 +380,6 @@ http://185.23.80.23:8080/DumaTV/index.m3u8
 
 
 
-
-
-
-
-
 #EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1570.png",РУССКИЙ ДЕТЕКТИВ
 http://176.113.48.221:8986/45
 
@@ -400,19 +395,27 @@ http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/9069.png",SCREAM HD
 http://88.218.242.237:8001/Scream_HD
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,VESNA
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-id="romance" tvg-logo="http://epg.one/img2/9179.png",VESNA HD
 http://88.218.242.237:8001/Romance_HD
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,9-1-1
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-id="suspense" tvg-logo="http://epg.one/img2/9180.png",9-1-1 HD
 http://88.218.242.237:8001/Suspense_HD
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/7901.png",DETECTIVEJAM HD
 http://88.218.242.237:8001/DetectiveJam_HD
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,КИНОМАН
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-id="kinosat" tvg-logo="http://epg.one/img2/2407.png",КИНОМАН
 http://88.218.242.237:8001/kinoman
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,ПАТРИОТ
+#EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="https://zsv.ucoz.net/kinozhelezo.png",КИНОЖЕЛЕЗО HD
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=k-NjGhi6zbRbggtmHIUL8Q&e=2065265031&scheme=https
+
+#EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="https://zsv.ucoz.net/kinolaffka.png",КИНОЛАФФКА HD
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=3-8K19N5xjsPY74KF2TfUg&e=2065265032&scheme=https
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/11469.png",ПАТРИОТ
 http://vipl.one/hls/4rfv5je97z/2070.m3u8
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cineman_HD_AM.png",CINEMAN HD AM
@@ -1318,30 +1321,6 @@ http://cityeden.catcast.tv/content/41333/index.m3u8
 #EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinobajt.jpg" tvg-id="no_epg_cinema",KINOБАЙТ-ЛУЧШИЕ фильмы
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/moviebytes_live
-
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-id="no_epg_cinema" tvg-logo="https://zsv.ucoz.net/kinozhelezo.png",КИНОЖЕЛЕЗО
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=09cuASII_HOaxki8OsQxgA&e=2069285053&scheme=https
-
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-id="no_epg_cinema" tvg-logo="https://zsv.ucoz.net/kinozhelezo.png",КИНОЖЕЛЕЗО HD
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=k-NjGhi6zbRbggtmHIUL8Q&e=2065265031&scheme=https
-
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-id="no_epg_cinema" tvg-logo="https://zsv.ucoz.net/kinozhelezo.png",КИНОЖЕЛЕЗО HD
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=k-NjGhi6zbRbggtmHIUL8Q&e=2065265031&scheme=https
-
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-id="no_epg_cinema" tvg-logo="https://zsv.ucoz.net/kinolaffka.png",КИНОЛАФФКА
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=9gx24jro7_w9qatCH3oJFQ&e=2069285053&scheme=https
-
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-id="no_epg_cinema" tvg-logo="https://zsv.ucoz.net/kinolaffka.png",КИНОЛАФФКА HD
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=3-8K19N5xjsPY74KF2TfUg&e=2065265032&scheme=https
-
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-id="no_epg_cinema" tvg-logo="https://zsv.ucoz.net/kinolaffka.png",КИНОЛАФФКА HD
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=EitE3dIQuvlRYwy1O3-YuA&e=2066519766&scheme=https
 
 #EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KURT_TV.png" tvg-id="no_epg_cinema",KURT TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
