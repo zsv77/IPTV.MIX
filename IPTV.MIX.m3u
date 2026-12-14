@@ -3,10 +3,6 @@
 
 #EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/983.png" tvg-id="Первый канал HD",ПЕРВЫЙ КАНАЛ HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://tv.ttk.mx:9093
-
-#EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/983.png" tvg-id="Первый канал HD",ПЕРВЫЙ КАНАЛ HD
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=cdEX_MDZxQc2DELRdY3CwQ&e=2069285048&scheme=https
 
 #EXTINF:-1 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/146.png" tvg-id="Первый канал" tvg-name="Первый канал",ПЕРВЫЙ КАНАЛ (СМОЛЕНСК)
@@ -35,10 +31,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
 
 #EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/2001.png" tvg-id="НТВ HD",НТВ HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://tv.ttk.mx:9127
-
-#EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/2001.png" tvg-id="НТВ HD",НТВ HD
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn.ntv.ru/ntv0/playlist.m3u8
 
 #EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/2001.png" tvg-id="НТВ HD",НТВ HD
@@ -56,10 +48,6 @@ https://rt-ct-smol-htlive.cdn.ngenix.net/hls/CH_R03_NTV/variant.m3u8
 #EXTINF:0 group-title="ЭФИРНЫЕ" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="http://epg.one/img2/162.png" tvg-id="НТВ",НТВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
-
-#EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/353.png" tvg-id="ТНТ",ТНТ HD
-#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-http://tv.ttk.mx:9128
 
 #EXTINF:0 group-title="ЭФИРНЫЕ" tvg-logo="http://epg.one/img2/353.png" tvg-id="ТНТ",ТНТ HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
@@ -396,95 +384,18 @@ http://185.23.80.23:8080/DumaTV/index.m3u8
 
 
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/3357.png",МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
-http://tv.ttk.mx:9169
 
 #EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1570.png",РУССКИЙ ДЕТЕКТИВ
 http://176.113.48.221:8986/45
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1570.png",РУССКИЙ ДЕТЕКТИВ
-http://tv.ttk.mx:9051
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/994.png",РУССКИЙ БЕСТСЕЛЛЕР
-http://tv.ttk.mx:9043
-
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/401.png",РУССКИЙ РОМАН
 http://vod.tuva.ru/rusroman/index.m3u8
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/53.png",РУССКИЙ ИЛЛЮЗИОН
-http://tv.ttk.mx:9027
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1620.png",КОМЕДИЯ
-http://tv.ttk.mx:9050
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1037.png",КИНО ТВ
-http://tv.ttk.mx:9046
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1037.png",КИНО ТВ
 http://vod.tuva.ru/kinotv/index.m3u8
 
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/2834.png",КИНОПОКАЗ
-http://tv.ttk.mx:9150
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/2754.png",ИЛЛЮЗИОН+
-http://tv.ttk.mx:9028
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/352.png",ЕВРОКИНО
-http://tv.ttk.mx:9030
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/518.png",НСТ
-http://tv.ttk.mx:9057
-
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/518.png",НСТ
 http://vod.tuva.ru/nst/index.m3u8
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/309.png",TV XXI
-http://tv.ttk.mx:9067
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/2754.png",CINEMA
-http://tv.ttk.mx:9053
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2447.png" ,ПОБЕДА
-http://tv.ttk.mx:9149
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/987.png",КИНОСЕМЬЯ
-http://tv.ttk.mx:9161
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/566.png",КИНОПРЕМЬЕРА
-http://tv.ttk.mx:9162
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/542.png",КИНОХИТ
-http://tv.ttk.mx:9163
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/462.png",КИНОСВИДАНИЕ
-http://tv.ttk.mx:9164
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1584.png",МУЖСКОЕ КИНО
-http://tv.ttk.mx:9165
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2493.png",КИНОУЖАС
-http://tv.ttk.mx:9193
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/644.png",КИНОМИКС
-http://tv.ttk.mx:9199
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1371.png",AMEDIA 1
-http://tv.ttk.mx:9155
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/2492.png" ,AMEDIA 2
-http://tv.ttk.mx:9156
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/127.png",VIJU TV1000
-http://tv.ttk.mx:9181
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/125.png",VIJU TV1000 ACTION
-http://tv.ttk.mx:9182
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/267.png",VIJU TV1000 РУССКОЕ
-http://tv.ttk.mx:9183
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2827.png",ТЕАТР
-http://tv.ttk.mx:9061
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/9069.png",SCREAM HD
 http://88.218.242.237:8001/Scream_HD
@@ -503,12 +414,6 @@ http://88.218.242.237:8001/kinoman
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,ПАТРИОТ
 http://vipl.one/hls/4rfv5je97z/2070.m3u8
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,КИНО 1 INTERNATIONAL
-http://195.209.212.23:8081/hls/Kino_1_int/playlist.m3u8
-
-#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,ДЕТСКОЕ КИНО INTERNATIONAL
-http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cineman_HD_AM.png",CINEMAN HD AM
 http://timeshift.arpinet.am/255/tracks-v1a1/mono.ts.m3u8
