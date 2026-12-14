@@ -674,7 +674,7 @@ http://iptv.netcome.ru:8000/play/a01o/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://iptv.netcome.ru:8000/play/a00t/index.m3u8
 
-#EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/7903.png" ,КИОН ХИТ
+#EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://ru.epg.one/img2/7903.png" ,КИОН ХИТ HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://iptv.netcome.ru:8000/play/a01j/index.m3u8
 
@@ -705,7 +705,7 @@ http://185.221.213.254:8080/Mafia2/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd258.okcdn.ru/playback/4212830514154?stkn=3-5AxYkRTClGxxwNYsB-PosDfNMu_Z8wVCxKPRiA5P1eG-dXv3IyUKjRPAmaGd92HY3VjEPNPE4&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINO777.png" tvg-id="3",KINO777
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINO777.png" tvg-id="7",KINO777
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://hls.goodgame.ru/hls/219255.m3u8
 
@@ -713,815 +713,815 @@ http://hls.goodgame.ru/hls/219255.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd69.okcdn.ru/playback/3780958366657?stkn=QkbWCnARWe2BdgDd2ZlIsACtDwpqkYXvX5avvzYaOvFMLx0UvcPKLeTbLVWs99SwkzSDsjYLt-I&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/kinowalk.png" tvg-id="no_epg_cinema",KINO WALK
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/kinowalk.png" tvg-id="7",KINO WALK
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinowalk_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/scripach.png" tvg-id="no_epg_cinema",SCRIPACH TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/scripach.png" tvg-id="7",SCRIPACH TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/scripachtv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/KinoJam.png" tvg-id="no_epg_cinema",KINOJAM
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/KinoJam.png" tvg-id="7",KINOJAM
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinojam_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/KinoMix.png" tvg-id="no_epg_cinema",KINOMIX
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/KinoMix.png" tvg-id="7",KINOMIX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/yurich_kinomix_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/chertv_zaruba_kinomix.png" tvg-id="no_epg_cinema",CHERTV ЗАРУБА + KINOMIX
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/chertv_zaruba_kinomix.png" tvg-id="7",CHERTV ЗАРУБА + KINOMIX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/dak3767_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/paranormal.png" tvg-id="no_epg_cinema",ПАРАНОРМАЛЬНЫЙ АРХИВ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/paranormal.png" tvg-id="7",ПАРАНОРМАЛЬНЫЙ АРХИВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/paranormal404_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/RE_BOOT.png" tvg-id="no_epg_cinema",RE_BOOT
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/RE_BOOT.png" tvg-id="7",RE_BOOT
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/re_boot_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/SeleCaoTV.png" tvg-id="no_epg_cinema",SELECAOTV1
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/SeleCaoTV.png" tvg-id="7",SELECAOTV1
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/selecaotv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/SeleCaoTV.png" tvg-id="no_epg_cinema",SELECAOTV2
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/SeleCaoTV.png" tvg-id="7",SELECAOTV2
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/selecaotv1_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/zsmedia.png" tvg-id="no_epg_cinema" ,ZS MEDIA
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/zsmedia.png" tvg-id="7" ,ZS MEDIA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd251.okcdn.ru/playback/3193011317595?stkn=W9XLVL6g8_mjPFdboe8diHBt2f8QhTG-ACCM0hfYdhbiAMlXT-4FSgUAo6r7xkePFP-OEOkxPqY&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/APRICUS_Life.png" tvg-id="no_epg_cinema" ,APRICUS LIFE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/APRICUS_Life.png" tvg-id="7" ,APRICUS LIFE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/apricus_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/videokasseta_vhs.png" tvg-id="no_epg_cinema",ВИДЕОКАССЕТА VHS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/videokasseta_vhs.png" tvg-id="7",ВИДЕОКАССЕТА VHS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/vhs90e_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/VHS_STORE.png" tvg-id="no_epg_cinema" ,VHS STORE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/VHS_STORE.png" tvg-id="7" ,VHS STORE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/channel36774366_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/vhsforever.png" tvg-id="no_epg_cinema" ,VHS FOREVER
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/vhsforever.png" tvg-id="7" ,VHS FOREVER
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/vhs-forever_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vhs_kino.png" tvg-id="no_epg_cinema" ,VHS КИНО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vhs_kino.png" tvg-id="7" ,VHS КИНО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/and7610_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/nastojashhij_vhs.png" tvg-id="no_epg_cinema",НАСТОЯЩИЙ VHS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/nastojashhij_vhs.png" tvg-id="7",НАСТОЯЩИЙ VHS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/realvhs_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kasseta.png" tvg-id="no_epg_cinema" ,КАССЕТА
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kasseta.png" tvg-id="7" ,КАССЕТА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/vhs_kasseta_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/my_iz_90-kh.png" tvg-id="no_epg_cinema" ,МЫ ИЗ 90-Х
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/my_iz_90-kh.png" tvg-id="7" ,МЫ ИЗ 90-Х
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/miiz90x_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ"  tvg-logo="https://zsv.ucoz.net/Logo2/VideoArsenal.png" tvg-id="no_epg_cinema",VIDEO ARSENAL
+#EXTINF:0 group-title="КИНОЗАЛЫ"  tvg-logo="https://zsv.ucoz.net/Logo2/VideoArsenal.png" tvg-id="7",VIDEO ARSENAL
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/videoarsenal_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ"  tvg-logo="https://zsv.ucoz.net/malder_vsjo_tv.png" tvg-id="no_epg_cinema",МАЛДЕР ВСЁ ТВ
+#EXTINF:0 group-title="КИНОЗАЛЫ"  tvg-logo="https://zsv.ucoz.net/malder_vsjo_tv.png" tvg-id="7",МАЛДЕР ВСЁ ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/maldrvsetv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ"  tvg-logo="https://zsv.ucoz.net/TYTY35RUS.png" tvg-id="no_epg_cinema",TYTYTV
+#EXTINF:0 group-title="КИНОЗАЛЫ"  tvg-logo="https://zsv.ucoz.net/TYTY35RUS.png" tvg-id="7",TYTYTV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/tytytv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINO_MULT.png" tvg-id="no_epg_cinema",KINO MULT
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINO_MULT.png" tvg-id="7",KINO MULT
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinomult_hd_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/VideoProkat.png" tvg-id="no_epg_cinema",VIDEO PROKAT FHD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/VideoProkat.png" tvg-id="7",VIDEO PROKAT FHD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/video_prokat_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/MOVIEE_TOPER.png" tvg-id="no_epg_cinema",MOVIEE TOPER
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/MOVIEE_TOPER.png" tvg-id="7",MOVIEE TOPER
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/movietoper_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINOLAMPA_FHD.png" tvg-id="no_epg_cinema",KINOLAMPA FHD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINOLAMPA_FHD.png" tvg-id="7",KINOLAMPA FHD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinolampa_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/BLOCKBUSTERS_TIME_FHD.jpg" tvg-id="no_epg_cinema",BLOCKBUSTERS TIME FHD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/BLOCKBUSTERS_TIME_FHD.jpg" tvg-id="7",BLOCKBUSTERS TIME FHD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/blockbusterstime_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/TIMETOMOVIE_FHD.png" tvg-id="no_epg_cinema",TIMETOMOVIE FHD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/TIMETOMOVIE_FHD.png" tvg-id="7",TIMETOMOVIE FHD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/timetomovie_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/TIMETOHORROR_FHD.png" tvg-id="no_epg_cinema",TIMETOHORROR FHD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/TIMETOHORROR_FHD.png" tvg-id="7",TIMETOHORROR FHD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/timetohorror_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/CINEMA_TIME.png" tvg-id="no_epg_cinema",CINEMA TIME
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/CINEMA_TIME.png" tvg-id="7",CINEMA TIME
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/cinematime_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/pervyj_rjad.png" tvg-id="no_epg_cinema" ,ПЕРВЫЙ РЯД
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/pervyj_rjad.png" tvg-id="7" ,ПЕРВЫЙ РЯД
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/perviryad_live%20
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Baragozz_TV.png" tvg-id="no_epg_cinema" ,BARAGOZZ_TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Baragozz_TV.png" tvg-id="7" ,BARAGOZZ_TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/baragozz_tv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/filmy_serialy_24_7_live.jpg" tvg-id="no_epg_cinema" ,ФИЛЬМЫ_СЕРИАЛЫ_24_7_LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/filmy_serialy_24_7_live.jpg" tvg-id="7" ,ФИЛЬМЫ_СЕРИАЛЫ_24_7_LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/w001f-stream_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/5347.jpg" tvg-id="no_epg_cinema",ФИЛЬМЫ СЕРИАЛЫ ТРАНСЛЯЦИИ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/5347.jpg" tvg-id="7",ФИЛЬМЫ СЕРИАЛЫ ТРАНСЛЯЦИИ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/id582512126_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/SERIAL_TV.jpg" tvg-id="no_epg_cinema" ,SERIAL TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/SERIAL_TV.jpg" tvg-id="8" ,SERIAL TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/serialtv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/serial4u.png" tvg-id="no_epg_cinema" ,SERIAL4U
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/serial4u.png" tvg-id="8" ,SERIAL4U
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/serial4u_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/filmy_u_maksima.png" tvg-id="no_epg_cinema" ,ФИЛЬМЫ У МАКСИМА
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/filmy_u_maksima.png" tvg-id="7" ,ФИЛЬМЫ У МАКСИМА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/mmaxim0vich_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/tokha_strim.png" tvg-id="no_epg_cinema" ,ТОХА СТРИМ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/tokha_strim.png" tvg-id="7" ,ТОХА СТРИМ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/toxa_stream_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/tohakino.png" tvg-id="no_epg_cinema" ,ТОХА КИНОМАН
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/tohakino.png" tvg-id="7" ,ТОХА КИНОМАН
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinomania_stream_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/lampo.png" tvg-id="no_epg_cinema" ,LAMPOTV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/lampo.png" tvg-id="7" ,LAMPOTV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/lampotv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Swat2k.png" tvg-id="no_epg_cinema" ,SWAT2K
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Swat2k.png" tvg-id="7" ,SWAT2K
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/swat2k_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/sever_tv.jpg" tvg-id="no_epg_cinema" ,SEVER_TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/sever_tv.jpg" tvg-id="7" ,SEVER_TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/severtv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/komedii247.png" tvg-id="no_epg_cinema" ,КОМЕДИИ 24/7
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/komedii247.png" tvg-id="7" ,КОМЕДИИ 24/7
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/cmexye4ku_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/melodramy-rutube.png" tvg-id="no_epg_cinema",МЕЛОДРАМЫ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/melodramy-rutube.png" tvg-id="7",МЕЛОДРАМЫ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/73cbe695b3c624629c2ff056e38ead75/index.m3u8?s=uNKM1CdJQ858V6Cu9V258A&e=2095594365&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/doramy-rutube.png" tvg-id="no_epg_cinema",ДОРАМЫ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/doramy-rutube.png" tvg-id="7",ДОРАМЫ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/5e3edd063411550ed6b67a8c0d7c96ea/index.m3u8?s=Q26_aluoz7T-_Cqxxwe2Kw&e=2095594365&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/fehntezi-rutube.png" tvg-id="no_epg_cinema",ФЭНТЕЗИ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/fehntezi-rutube.png" tvg-id="7",ФЭНТЕЗИ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/40fce8bc38735c864c0369228a72e59b/index.m3u8?s=V_P8m3ECOAAkCYfpVrnMsg&e=2095594366&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/trillery-rutube.png" tvg-id="no_epg_cinema",ТРИЛЛЕРЫ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/trillery-rutube.png" tvg-id="7",ТРИЛЛЕРЫ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/f7c1387e288223779b2b53937843233a/index.m3u8?s=2dFZBHvFLDWR2QqeVlYNlw&e=2095594366&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/uzhasy-rutube.png" tvg-id="no_epg_cinema",УЖАСЫ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/uzhasy-rutube.png" tvg-id="7",УЖАСЫ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=Ie5wZ0OdqW4qId7mq9QFcA&e=2095594366&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/kriminal-rutube.png" tvg-id="no_epg_cinema",КРИМИНАЛ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/kriminal-rutube.png" tvg-id="7",КРИМИНАЛ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=4nE476RqyPj0NLD6ugIVow&e=2095594366&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/fantastika-rutube.png" tvg-id="no_epg_cinema",ФАНТАСТИКА (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/fantastika-rutube.png" tvg-id="7",ФАНТАСТИКА (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=xCjVjkPfRS5PVImHNs3W5A&e=2095594367&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/ehkshn-rutube.png" tvg-id="no_epg_cinema",ЭКШН (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/ehkshn-rutube.png" tvg-id="7",ЭКШН (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=Zz2s_Dy6qRqWMH2FfbDnuw&e=2095594367&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/komedii-rutube.png" tvg-id="no_epg_cinema",КОМЕДИИ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/komedii-rutube.png" tvg-id="7",КОМЕДИИ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=EYv7Blrk4yNxf0k4C4mquA&e=2095594367&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/prikljuchenija-rutube.png" tvg-id="no_epg_cinema",ПРИКЛЮЧЕНИЯ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/prikljuchenija-rutube.png" tvg-id="7",ПРИКЛЮЧЕНИЯ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=83-4MNV2LT9Pc5z4WyuvKA&e=2095594368&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/dramy-rutube.png" tvg-id="no_epg_cinema",ДРАМЫ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/dramy-rutube.png" tvg-id="7",ДРАМЫ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=WDYrkqJlttuL5TfmCIfYoA&e=2095594370&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/indijskie_filmy-rutube.png" tvg-id="no_epg_cinema",ИНДИЙСКИЕ ФИЛЬМЫ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/indijskie_filmy-rutube.png" tvg-id="7",ИНДИЙСКИЕ ФИЛЬМЫ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/8b077d20877c0cd70b5bc4a090b9f37e/index.m3u8?s=nU2H4bU9S9IUbruVeVmeEQ&e=2095594368&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/tureckie_filmy-rutube.png" tvg-id="no_epg_cinema",ТУРЕЦКИЕ ФИЛЬМЫ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/tureckie_filmy-rutube.png" tvg-id="7",ТУРЕЦКИЕ ФИЛЬМЫ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/2814e12b4ef6c528967736441c2e2803/index.m3u8?s=azzojneEm8ocWWSAcoFnaA&e=2095594368&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/latinoamerikanskie_filmy-rutube.png" tvg-id="no_epg_cinema",ЛАТИНОАМЕРИКАНСКИЕ ФИЛЬМЫ (RUTUBE)
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo4/latinoamerikanskie_filmy-rutube.png" tvg-id="7",ЛАТИНОАМЕРИКАНСКИЕ ФИЛЬМЫ (RUTUBE)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/4d06d4d152d087f3792a5b15dc729562/index.m3u8?s=29ufQfXrF1r70GmLupijMA&e=2095594369&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vselennaja_garri_pottera.png" tvg-id="no_epg_cinema",ВСЕЛЕННАЯ ГАРРИ ПОТТЕРА
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vselennaja_garri_pottera.png" tvg-id="7",ВСЕЛЕННАЯ ГАРРИ ПОТТЕРА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/f6a3656e5ef574982994ddf2e5003341/index.m3u8?s=N6pIx7Fi--1aRyMicxiNYA&e=2087898209&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vselennaja_zvezdnykh_vojn.png" tvg-id="no_epg_cinema",ВСЕЛЕННАЯ ЗВЕЗДНЫХ ВОЙН
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vselennaja_zvezdnykh_vojn.png" tvg-id="7",ВСЕЛЕННАЯ ЗВЕЗДНЫХ ВОЙН
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/dcd36c7833f9431e6e6c902515c6c3ac/index.m3u8?s=8Rvr_KoGTYWePHeLLRUMlA&e=2088007313&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vselennaja_vlastelina_kolec.png" tvg-id="no_epg_cinema",ВСЕЛЕННАЯ ВЛАСТЕЛИНА КОЛЕЦ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vselennaja_vlastelina_kolec.png" tvg-id="7",ВСЕЛЕННАЯ ВЛАСТЕЛИНА КОЛЕЦ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/6f99d2a36810a41acc8f66af25441ae3/index.m3u8?s=gzTDddWqt5xtwfLzV2xP7Q&e=2090947265&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vselennaja_dc.png" tvg-id="no_epg_cinema",ВСЕЛЕННАЯ DC
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vselennaja_dc.png" tvg-id="7",ВСЕЛЕННАЯ DC
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/31cd70d4054fbbde3b169d9a6972515c/index.m3u8?s=AMsR-F6VUPtvhQdeOAZlAQ&e=2090947409&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Marvel_Cinematic_Universe.png" tvg-id="no_epg_cinema",MARVEL CINEMATIC UNIVERSE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Marvel_Cinematic_Universe.png" tvg-id="7",MARVEL CINEMATIC UNIVERSE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/3abeb7577fd38ac4b8130bb8e03418f2/index.m3u8?s=Zk-U5xs6PnXC_hrCvTQSIQ&e=2087765363&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/APPLE_TV_MIX.png" tvg-id="no_epg_cinema",APPLE TV MIX
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/APPLE_TV_MIX.png" tvg-id="7",APPLE TV MIX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/478a825bfd784e1e9de08ceceb3d2121/index.m3u8?s=ahuXGeS6k7qpWvoUD8XSmA&e=2089561706&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/APPLE_TV_Action_Time.png" tvg-id="no_epg_cinema",APPLE TV ACTION TIME
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/APPLE_TV_Action_Time.png" tvg-id="7",APPLE TV ACTION TIME
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/74bb437ef478a52f42198c50d4241dc7/index.m3u8?s=jRBAV1A5l_uTMotVPtUGbA&e=2088007796&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/APPLE_TV_Womens_Stories.png" tvg-id="no_epg_cinema",APPLE TV WOMENS STORIES
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/APPLE_TV_Womens_Stories.png" tvg-id="7",APPLE TV WOMENS STORIES
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=Xjb5m-V_rhgqpU1n8eIFaA&e=2088007858&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/AMAZON_PRIME_VIDEO.png" tvg-id="no_epg_cinema",AMAZON PRIME VIDEO MEN'S CLUB
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/AMAZON_PRIME_VIDEO.png" tvg-id="7",AMAZON PRIME VIDEO MEN'S CLUB
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=uagq7qyIq4Aezo9xxqoWOA&e=2087404567&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/AMAZON_PRIME_VIDEO.png" tvg-id="no_epg_cinema",AMAZON PRIME VIDEO ROMANCE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/AMAZON_PRIME_VIDEO.png" tvg-id="7",AMAZON PRIME VIDEO ROMANCE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=bc7lIzRmSEzK6u8bhfl1RA&e=2087404289&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Epic_Media.png" tvg-id="no_epg_cinema" ,EPIC MEDIA
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Epic_Media.png" tvg-id="7" ,EPIC MEDIA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd173.okcdn.ru/playback/14311402711915?stkn=K_hqumA4lgtOZKnuZP3fAn3e8cK0AH1eErnKrpXHUv7ixFcyPDVbm-bX6mZhZ_buE6WcRQ9FaVQ8&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Epic_Media_Love.png" tvg-id="no_epg_cinema" ,EPIC MEDIA LOVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Epic_Media_Love.png" tvg-id="7" ,EPIC MEDIA LOVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/21f3993ed8291b70208aa06c982c731f/index.m3u8?s=O0w-BwhM6MLYtEKXW31qEw&e=2083267933&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Epic_Media_Plus.png" tvg-id="no_epg_cinema" ,EPIC MEDIA PLUS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Epic_Media_Plus.png" tvg-id="7" ,EPIC MEDIA PLUS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/0ed0696149c131d3a7349372d730d4e6/index.m3u8?s=ejq9WptLi-xHQUsbK9tDXg&e=2081697927&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/ZOV.png" tvg-id="no_epg_cinema",ЗОВ ТВ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/ZOV.png" tvg-id="7",ЗОВ ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://183.giatvcdn.com/giatv/giatv-tvzovlivestream/tvzovlivestream/playlist.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/ZOVBlack.png" tvg-id="no_epg_cinema",ЗОВ ТВ BLACK
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/ZOVBlack.png" tvg-id="7",ЗОВ ТВ BLACK
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://183.giatvcdn.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/playlist.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/ZOVRed.png" tvg-id="no_epg_cinema",ЗОВ ТВ RED
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/ZOVRed.png" tvg-id="7",ЗОВ ТВ RED
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://183.giatvcdn.com/giatv/giatv-tvzov%20RED/tvzov%20RED/playlist.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/CINEMATIQUE.png" tvg-id="no_epg_cinema",CINEMATIQUE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/CINEMATIQUE.png" tvg-id="7",CINEMATIQUE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/cinematique_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINOLIVE24.png" tvg-id="no_epg_cinema",KINOLIVE24
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KINOLIVE24.png" tvg-id="7",KINOLIVE24
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinolive24_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/sochi-tv.jpg" tvg-id="no_epg_cinema",СОЧИ-ТВ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/sochi-tv.jpg" tvg-id="7",СОЧИ-ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/sochi_tv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/DR_COO.jpg" tvg-id="no_epg_cinema",DR_COO
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/DR_COO.jpg" tvg-id="7",DR_COO
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/dr_coo_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/ZOOOM_TV.jpg" tvg-id="no_epg_cinema",ZOOOM_TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/ZOOOM_TV.jpg" tvg-id="7",ZOOOM_TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/zooom_tv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/PianoBlack_Play.png" tvg-id="no_epg_cinema",PIANOBLACK PLAY
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/PianoBlack_Play.png" tvg-id="7",PIANOBLACK PLAY
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/pianoblackplay_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinolenta_live.png" tvg-id="no_epg_cinema",КИНОЛЕНТА LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinolenta_live.png" tvg-id="7",КИНОЛЕНТА LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinolenta_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/filmoskop.png" tvg-id="no_epg_cinema" ,ФИЛЬМОСКОП
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/filmoskop.png" tvg-id="7" ,ФИЛЬМОСКОП
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/filmscope_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/VBRS.png" ,VB РОССИЙСКИЕ СЕРИАЛЫ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/VBRS.png" tvg-id="8",VB РОССИЙСКИЕ СЕРИАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/russerials_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/detektivy_kazhdyj_den.png" tvg-id="no_epg_cinema",ДЕТЕКТИВЫ КАЖДЫЙ ДЕНЬ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/detektivy_kazhdyj_den.png" tvg-id="7",ДЕТЕКТИВЫ КАЖДЫЙ ДЕНЬ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/e05401be60a9cc719fa7075b6e77b86d/index.m3u8?s=wbVW8VM26OpdW5kxFYEmSQ&e=2069694293&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/VKTV_HD_CINEMA.png" tvg-id="no_epg_cinema",VKTV HD CINEMA
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/VKTV_HD_CINEMA.png" tvg-id="7",VKTV HD CINEMA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/vktv_hd_cinema_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/DREAKINGDAD.jpg" tvg-id="no_epg_cinema",DREAKINGDAD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/DREAKINGDAD.jpg" tvg-id="7",DREAKINGDAD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://assimilator.tv/uploads/DreakingDad.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/dvach.png" tvg-id="no_epg_cinema",ДВАЧ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/dvach.png" tvg-id="7",ДВАЧ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/300560a65014ec501a25b1f79df9ad90/index.m3u8?s=gDOhfmWnk0J89LgBtDU-BQ&e=2089560978&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/tvoj_kinoteatr.png" tvg-id="no_epg_cinema",ТВОЙ КИНОТЕАТР
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/tvoj_kinoteatr.png" tvg-id="7",ТВОЙ КИНОТЕАТР
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/e08e513c4e33f52fce3a975b5cb6932c/index.m3u8?s=rXoN2H9fvKgm-dRbe0cUHQ&e=2087554610&scheme=https
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/LAMPOVOETV.png" tvg-id="no_epg_cinema",LAMPOVOETV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/LAMPOVOETV.png" tvg-id="7",LAMPOVOETV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/lampovoetv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/STRIMACH.png" tvg-id="no_epg_cinema",STRIMACH
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/STRIMACH.png" tvg-id="7",STRIMACH
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/strimach_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinofilmy_2026.png" tvg-id="no_epg_cinema",КИНОФИЛЬМЫ 2026
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinofilmy_2026.png" tvg-id="3",КИНОФИЛЬМЫ 2026
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/channel36569193_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/sssr.png" tvg-id="no_epg_cinema",СССР
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/sssr.png" tvg-id="4",СССР
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://str2.iptvhd.ru:8080/sssr_kino/index.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/sov.kom.png" tvg-id="no_epg_cinema",СОВ.КОМ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/sov.kom.png" tvg-id="4",СОВ.КОМ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://live20.bozztv.com/giatvplayout7/ushba-rfilrms-z/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/scorpio05yt_kino.png" tvg-id="no_epg_cinema",SCORPIO05YT КИНО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/scorpio05yt_kino.png" tvg-id="7",SCORPIO05YT КИНО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/scorpio05_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinostrim.png" tvg-id="no_epg_cinema",КИНОСТРИМ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinostrim.png" tvg-id="7",КИНОСТРИМ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/channel30001568_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinoserialy.png" tvg-id="no_epg_cinema",КИНОСЕРИАЛЫ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinoserialy.png" tvg-id="8",КИНОСЕРИАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/zagar_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinoteatr_bez_biletov.jpg" tvg-id="no_epg_cinema",КИНОТЕАТР БЕЗ БИЛЕТОВ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinoteatr_bez_biletov.jpg" tvg-id="7",КИНОТЕАТР БЕЗ БИЛЕТОВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/x-x-vanes-x-x_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Real_State_Films.png" tvg-id="no_epg_cinema",REAL STATE FILMS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Real_State_Films.png" tvg-id="7",REAL STATE FILMS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/rsf_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/uzhas_tv.png" tvg-id="no_epg_cinema",УЖАС ТВ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/uzhas_tv.png" tvg-id="7",УЖАС ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/horrortv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Kli_novinki.png" tvg-id="no_epg_cinema",KLI MEDIA НОВИНКИ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Kli_novinki.png" tvg-id="4",KLI MEDIA НОВИНКИ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/klimedia_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Shurentiy.png" tvg-id="no_epg_cinema",ШУРЕНТИЙ LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Shurentiy.png" tvg-id="7",ШУРЕНТИЙ LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/shurentiy_live_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/RedFox.png" tvg-id="no_epg_cinema",REDFОХ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/RedFox.png" tvg-id="7",REDFОХ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/redfoxs_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/LegionTV.png" tvg-id="no_epg_cinema",LEGION TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/LegionTV.png" tvg-id="7",LEGION TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/legion-tv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/DimponHD.png" tvg-id="no_epg_cinema",DIMPON HD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/DimponHD.png" tvg-id="7",DIMPON HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/dimpon_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinokhit_hd.png" tvg-id="no_epg_cinema",KINOХИТ HD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinokhit_hd.png" tvg-id="7",KINOХИТ HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/4khits_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kino_kino_kino.png" tvg-id="no_epg_cinema",КИНО КИНО КИНО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kino_kino_kino.png" tvg-id="7",КИНО КИНО КИНО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinopro_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinofon.png" tvg-id="no_epg_cinema" ,KINOFON
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinofon.png" tvg-id="7" ,KINOFON
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinofon_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/alexfilms.png" tvg-id="no_epg_cinema" ,ALEX.FILMS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/alexfilms.png" tvg-id="7" ,ALEX.FILMS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/alex.films_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/russerials.png" tvg-id="no_epg_cinema" ,RUS SERIALS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/russerials.png" tvg-id="8" ,RUS SERIALS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/zzz881_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kvintet_tarantello.png" tvg-id="no_epg_cinema" ,КВИНТЕТ ТАРАНТЕЛЛО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kvintet_tarantello.png" tvg-id="7" ,КВИНТЕТ ТАРАНТЕЛЛО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinotarantello_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ZOXAN.png" tvg-id="no_epg_cinema" ,ZOXAN
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ZOXAN.png" tvg-id="7" ,ZOXAN
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/zoxan31_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Poison.png" tvg-id="no_epg_cinema" ,POISON
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Poison.png" tvg-id="7" ,POISON
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/harbingerplay_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/portal_v_kino.png" tvg-id="no_epg_cinema" ,ПОРТАЛ В КИНО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/portal_v_kino.png" tvg-id="7" ,ПОРТАЛ В КИНО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/portal_v_kino_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Lisfix.png" tvg-id="no_epg_cinema" ,LISFIX
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Lisfix.png" tvg-id="7" ,LISFIX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/lisfix_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/3JIou_TaTapuH.png" tvg-id="no_epg_cinema" ,3JIOU TATAPUH
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/3JIou_TaTapuH.png" tvg-id="7" ,3JIOU TATAPUH
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/3jiou_tatapuh_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/egor_egorych.png" tvg-id="no_epg_cinema" ,ЕГОР ЕГОРЫЧ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/egor_egorych.png" tvg-id="7" ,ЕГОР ЕГОРЫЧ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/yegor_yegorych_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinostrim.png" tvg-id="no_epg_cinema" ,К И Н О С Т Р И М
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinostrim.png" tvg-id="7" ,К И Н О С Т Р И М
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/seryy_volkk_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/jozhik_v_tumane.png" tvg-id="no_epg_cinema" ,ЁЖИК В ТУМАНЕ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/jozhik_v_tumane.png" tvg-id="7" ,ЁЖИК В ТУМАНЕ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/hurumburumum_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinoteka_full_hd.png" tvg-id="no_epg_cinema" ,Кинотека FULL_HD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinoteka_full_hd.png" tvg-id="7" ,Кинотека FULL_HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinoteka_full_hd_top_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/sait_live.png" tvg-id="no_epg_cinema" ,СВЯТОЙ LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/sait_live.png" tvg-id="7" ,СВЯТОЙ LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/misha.sdyt_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/nekino.png" tvg-id="no_epg_cinema" ,НЕКИНО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/nekino.png" tvg-id="7" ,НЕКИНО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/notnotes_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/vagkino.png" tvg-id="no_epg_cinema" ,VAG KINO 164
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/vagkino.png" tvg-id="7" ,VAG KINO 164
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/vagner164_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinohunos.png" tvg-id="no_epg_cinema" ,КИНОХУНОС
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinohunos.png" tvg-id="7" ,КИНОХУНОС
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinokunos_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/BackinUSSR.png" tvg-id="no_epg_cinema" ,НАЗАД В СССР
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/BackinUSSR.png" tvg-id="7" ,НАЗАД В СССР
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/backtotheussr_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/VHSPower.png" tvg-id="no_epg_cinema" ,VHS POWER
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/VHSPower.png" tvg-id="7" ,VHS POWER
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/noir_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/nostalgija_live.png" tvg-id="no_epg_cinema" ,НОСТАЛЬГИЯ LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/nostalgija_live.png" tvg-id="7" ,НОСТАЛЬГИЯ LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/nostal77_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Astrix116.png" tvg-id="no_epg_cinema" ,ASTRIX116
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Astrix116.png" tvg-id="7" ,ASTRIX116
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/astrix116_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/AASS.png" tvg-id="no_epg_cinema" ,AASS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/AASS.png" tvg-id="7" ,AASS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/aaasss_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/IZO-SCREEN.png" tvg-id="no_epg_cinema" ,IZO-SCREEN
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/IZO-SCREEN.png" tvg-id="7" ,IZO-SCREEN
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/izo_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/dikarka.png" tvg-id="no_epg_cinema" ,ДИКАРКА
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/dikarka.png" tvg-id="7" ,ДИКАРКА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/dikarka_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/max.png" tvg-id="no_epg_cinema" ,MAX LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/max.png" tvg-id="7" ,MAX LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/maximum_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/bossfilm.png" tvg-id="no_epg_cinema" ,BOSSFILM
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/bossfilm.png" tvg-id="7" ,BOSSFILM
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/bossfilm_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/romeo.png" tvg-id="no_epg_cinema" ,ROMEO VIDEO
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/romeo.png" tvg-id="7" ,ROMEO VIDEO
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/romantic_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ehkvilibrium.png" tvg-id="no_epg_cinema" ,ЭКВИЛИБРИУМ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ehkvilibrium.png" tvg-id="7" ,ЭКВИЛИБРИУМ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/equilibrium_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/reanimator_vhs.png" tvg-id="no_epg_cinema" ,РЕАНИМАТОР VHS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/reanimator_vhs.png" tvg-id="7" ,РЕАНИМАТОР VHS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/reanimator_vhs_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/sevanz.png" tvg-id="no_epg_cinema" ,SЕVАNZ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/sevanz.png" tvg-id="7" ,SЕVАNZ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/sevanz_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/modern2.png" tvg-id="no_epg_cinema" ,ОСТОРОЖНО МОДЕРН 2
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/modern2.png" tvg-id="7" ,ОСТОРОЖНО МОДЕРН 2
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/ostorozhnomodern2_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/SnBo.png" tvg-id="no_epg_cinema" ,SNOOCHIES BOOCHIES
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/SnBo.png" tvg-id="7" ,SNOOCHIES BOOCHIES
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/sinema_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/smotrim_zanovo.png" tvg-id="no_epg_cinema" ,СМОТРИМ ЗАНОВО 
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/smotrim_zanovo.png" tvg-id="7" ,СМОТРИМ ЗАНОВО 
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://lbgo.bozztv.com/07/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ZumiBox.png" tvg-id="no_epg_cinema" ,ZUMIBOX
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ZumiBox.png" tvg-id="7" ,ZUMIBOX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/zumibox_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/videochan.png" tvg-id="no_epg_cinema" ,VIDEO CHANNEL
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/videochan.png" tvg-id="7" ,VIDEO CHANNEL
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/video_channel_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/videoserial.png" tvg-id="no_epg_cinema" ,VIDEO SERIAL
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/videoserial.png" tvg-id="7" ,VIDEO SERIAL
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/videoserial_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/mirkino.png" tvg-id="no_epg_cinema" ,ФИЛЬМЫ НОВИНКИ LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/mirkino.png" tvg-id="3" ,ФИЛЬМЫ НОВИНКИ LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/mir.kinoxi_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Aisman.png" tvg-id="no_epg_cinema" ,AISMAN
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Aisman.png" tvg-id="7" ,AISMAN
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/aisman_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/u_kraja_bezdny.png" tvg-id="no_epg_cinema" ,У КРАЯ БЕЗДНЫ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/u_kraja_bezdny.png" tvg-id="7" ,У КРАЯ БЕЗДНЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/ddator_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/InMuNa.png" tvg-id="no_epg_cinema" ,INMUNA
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/InMuNa.png" tvg-id="7" ,INMUNA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/inmuna_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/filmyserialy_live.png" tvg-id="no_epg_cinema" ,ФИЛЬМЫ&СЕРИАЛЫ LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/filmyserialy_live.png" tvg-id="7" ,ФИЛЬМЫ&СЕРИАЛЫ LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/films_serials_24_7_live_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ZubFilm.png" tvg-id="no_epg_cinema" ,ZUBRILOM FILM
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ZubFilm.png" tvg-id="7" ,ZUBRILOM FILM
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/zubrilomfilm_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ZubFran.png" tvg-id="no_epg_cinema" ,ZUBRILOM FRANCHISE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ZubFran.png" tvg-id="7" ,ZUBRILOM FRANCHISE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/zubrilommusic.ru_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/filmomanija.png" tvg-id="no_epg_cinema" ,ФИЛЬМОМАНИЯ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/filmomanija.png" tvg-id="7" ,ФИЛЬМОМАНИЯ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/filmomania_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinopro.png" tvg-id="no_epg_cinema" ,KINOPRO
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinopro.png" tvg-id="7" ,KINOPRO
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinopro_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinononstop.png" tvg-id="no_epg_cinema" ,КИНОНОНСТОП
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinononstop.png" tvg-id="7" ,КИНОНОНСТОП
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/nonestopmovie_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/dimitron_film.png" tvg-id="no_epg_cinema" ,ДИМИТРОН ФИЛЬМ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/dimitron_film.png" tvg-id="7" ,ДИМИТРОН ФИЛЬМ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/dondimitron_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/PrizraK_PlaY.png" tvg-id="no_epg_cinema" ,PRIZRAK PLAY
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/PrizraK_PlaY.png" tvg-id="7" ,PRIZRAK PLAY
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/vampiro1965_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/amigo.png" tvg-id="no_epg_cinema" ,CHOWAMIGO
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/amigo.png" tvg-id="7" ,CHOWAMIGO
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/chowamigo_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/TopMoment.png" tvg-id="no_epg_cinema" ,TOPMOMENT
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/TopMoment.png" tvg-id="7" ,TOPMOMENT
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/topmomentlive_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/KrotFa.png" tvg-id="no_epg_cinema" ,KROTFA
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/KrotFa.png" tvg-id="7" ,KROTFA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/krotfa_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/PartizaNka.png" tvg-id="no_epg_cinema" ,PARTIZANKA TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/PartizaNka.png" tvg-id="7" ,PARTIZANKA TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/partizanka_tv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/filmvibes.png" tvg-id="no_epg_cinema" ,FILMVIBES
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/filmvibes.png" tvg-id="7" ,FILMVIBES
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/filmvibes_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/HyBteX.png" tvg-id="no_epg_cinema" ,HYBTEX
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/HyBteX.png" tvg-id="7" ,HYBTEX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/hybtex_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/LysOFF.png" tvg-id="no_epg_cinema" ,LYSOFF
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/LysOFF.png" tvg-id="7" ,LYSOFF
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/lysoff_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/pikabu.png" tvg-id="no_epg_cinema" ,ПИКАБУ!
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/pikabu.png" tvg-id="7" ,ПИКАБУ!
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/pipa39_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/DiTi.png" tvg-id="no_epg_cinema" ,ДИТИ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/DiTi.png" tvg-id="7" ,ДИТИ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/mychennal12345_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Amber.png" tvg-id="no_epg_cinema" ,АМБЕРГЕЙТ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Amber.png" tvg-id="7" ,АМБЕРГЕЙТ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/ambergate_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Milash.png" tvg-id="no_epg_cinema" ,МИЛАШ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Milash.png" tvg-id="7" ,МИЛАШ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/milah_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vb_vsjo_v_odnom.png" tvg-id="no_epg_cinema" ,VB ВСЁ В ОДНОМ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/vb_vsjo_v_odnom.png" tvg-id="7" ,VB ВСЁ В ОДНОМ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd211.okcdn.ru/playback/10851904072503?stkn=vuFWuALgx71Me_ImIyokT79ubnoxRPa5tX13N_kAoYvrXqqzlbVswhiDCtHEigaPYfKql22Cb_Ze&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/dom_z.png" tvg-id="no_epg_cinema" ,ДОМ Z
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/dom_z.png" tvg-id="7" ,ДОМ Z
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/raznoekino_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kino05.png" tvg-id="no_epg_cinema" ,КИНО05
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kino05.png" tvg-id="7" ,КИНО05
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kino05_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/BOH.png" tvg-id="no_epg_cinema" ,BOH
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/BOH.png" tvg-id="7" ,BOH
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/boh_music_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ehra_vhs.png" tvg-id="no_epg_cinema" ,ЭРА VHS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ehra_vhs.png" tvg-id="7" ,ЭРА VHS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/era_vhs_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinoteka.png" tvg-id="no_epg_cinema" ,КИНОТЕКА
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kinoteka.png" tvg-id="7" ,КИНОТЕКА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinoteka_full_hd_top_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/akudji.png" tvg-id="no_epg_cinema" ,AKUDJI
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/akudji.png" tvg-id="7" ,AKUDJI
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/akudjitv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Prodigy_Movie.png" tvg-id="no_epg_cinema" ,PRODIGY MOVIE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Prodigy_Movie.png" tvg-id="7" ,PRODIGY MOVIE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/roman_prodigy_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/LifeZ.png" tvg-id="no_epg_cinema" ,LIFEZ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/LifeZ.png" tvg-id="7" ,LIFEZ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/zhekos_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Jon_Ricci.png" tvg-id="no_epg_cinema" ,JON RICCI
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Jon_Ricci.png" tvg-id="7" ,JON RICCI
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/jonricci_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/4k_kino_i_serialy.png" tvg-id="no_epg_cinema" ,4K — Кино и сериалы
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/4k_kino_i_serialy.png" tvg-id="7" ,4K - КИНО И СЕРИАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/4khits_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Alexis_Assa.png" tvg-id="no_epg_cinema" ,ALEXIS ASSA
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Alexis_Assa.png" tvg-id="7" ,ALEXIS ASSA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/alexisassa_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Horror_TV.png" tvg-id="no_epg_cinema" ,HORROR TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Horror_TV.png" tvg-id="7" ,HORROR TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/htv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/FilmsSerialsEveryDay.png" tvg-id="no_epg_cinema" ,FILMSSERIALSEVERYDAY
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/FilmsSerialsEveryDay.png" tvg-id="7" ,FILMSSERIALSEVERYDAY
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/filmsserialseveryday_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/547.jpg" tvg-id="no_epg_cinema" ,1ST_WITCH
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/547.jpg" tvg-id="7" ,1ST_WITCH
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://kinowalk.hopto.org/witch_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Profeccor..png" tvg-id="no_epg_cinema" ,PROFECCOR.
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Profeccor..png" tvg-id="7" ,PROFECCOR.
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/profeccor_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/KinoBar.png" tvg-id="no_epg_cinema",КИНОБАР
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/KinoBar.png" tvg-id="7",КИНОБАР
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd267.okcdn.ru/playback/11865043512184?stkn=p0OaO5TQj0hmPh-enAH6jwik4eAW-hSWqeUavrF42cOWe1NwiqXtzfBm7xzkYNBMGpm9hvJiH37E&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/NEZABUDKA.png" tvg-id="no_epg_cinema",NEZABUDKA
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/NEZABUDKA.png" tvg-id="7",NEZABUDKA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/nezabudka_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/avatar-2-.jpg" tvg-id="no_epg_cinema",КИНОТЕАТР БЕЗ БИЛЕТОВ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/avatar-2-.jpg" tvg-id="7",КИНОТЕАТР БЕЗ БИЛЕТОВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/x-x-vanes-x-x_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/filmy_sssr.png" tvg-id="no_epg_cinema",ФИЛЬМЫ СССР
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/filmy_sssr.png" tvg-id="4",ФИЛЬМЫ СССР
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://fl1003.bozztv.com/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/avatar-2-.png" tvg-id="no_epg_cinema",БРAТ БЕЛAРУСКИЙ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/avatar-2-.png" tvg-id="7",БРAТ БЕЛAРУСКИЙ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/bratbelarus_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/6387.png" tvg-id="no_epg_cinema",ХОТТАБЫЧ_SHOW
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/6387.png" tvg-id="7",ХОТТАБЫЧ_SHOW
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/hottabych_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/avatar-4-.jpg" tvg-id="no_epg_cinema",KINOБАЙТ-ЛУЧШИЕ ФИЛЬМЫ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/avatar-4-.jpg" tvg-id="7",KINOБАЙТ-ЛУЧШИЕ ФИЛЬМЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/moviebytes_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Kinozal.png" tvg-id="no_epg_cinema",КИНОЗАЛ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Kinozal.png" tvg-id="7",КИНОЗАЛ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://185.57.68.33/237/mpegts
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/provincija.png" tvg-id="no_epg_cinema",ПРОВИНЦИЯ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/provincija.png" tvg-id="7",ПРОВИНЦИЯ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://ab2262fdd9c5.eu-central-1.playback.live-video.net/api/video/v1/eu-central-1.061051251131.channel.rmtRK2FPYHmD.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/FRXNKL1N.png" tvg-id="no_epg_cinema",FRXNKL1N
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/FRXNKL1N.png" tvg-id="7",FRXNKL1N
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/frxnkl1n_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kladovaja_filmov.png" tvg-id="no_epg_cinema",КЛАДОВАЯ ФИЛЬМОВ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kladovaja_filmov.png" tvg-id="7",КЛАДОВАЯ ФИЛЬМОВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/skladfilm_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/mir_ekho.png" tvg-id="no_epg_cinema",МИР ЕХО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/mir_ekho.png" tvg-id="7",МИР ЕХО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/mirdobro_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/NeoVision_TV.png" tvg-id="no_epg_cinema",NEOVISION TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/NeoVision_TV.png" tvg-id="7",NEOVISION TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/neovisiontv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ljuska_vedma.png" tvg-id="no_epg_cinema",ЛЮСЬКА ВЕДЬМА
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/ljuska_vedma.png" tvg-id="7",ЛЮСЬКА ВЕДЬМА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/lucyvedminaaaa_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/MetalAlex.png" tvg-id="no_epg_cinema",METALALEX
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/MetalAlex.png" tvg-id="7",METALALEX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/metalalex_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/VKKinoSer.png" tvg-id="no_epg_cinema",VK КИНО И СЕРИАЛЫ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/VKKinoSer.png" tvg-id="7",VK КИНО И СЕРИАЛЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd163.okcdn.ru/playback/12955145284352?stkn=6ch0LLXwWD0t6QW_q7NmQy3fxPoTdQt7CB_dXr_LEFueWUH8_kDzjDtZ9KMbMuhVr1UElvIN76k&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Wihail.png" tvg-id="no_epg_cinema",WIHAIL FHD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Wihail.png" tvg-id="7",WIHAIL FHD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/wihail_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Movify_kino.png" tvg-id="no_epg_cinema",MOVIFY KINO
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Movify_kino.png" tvg-id="7",MOVIFY KINO
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://void.greenhosting.ru/MovifyKino_Mpeg4/index.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Arpinet.png" tvg-id="no_epg_cinema",ARPINET
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Arpinet.png" tvg-id="7",ARPINET
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://timeshift.arpinet.am/237/index.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Family.png" tvg-id="no_epg_cinema",СЕМЕЙНЫЙ ПРОСМОТР LIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Family.png" tvg-id="7",СЕМЕЙНЫЙ ПРОСМОТР LIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/liveprointerny_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/khitman_tv.jpg" tvg-id="no_epg_cinema",ХИТМАН ТВ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/khitman_tv.jpg" tvg-id="7",ХИТМАН ТВ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/xutmahtv_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinoshkino.jpg" tvg-id="no_epg_cinema",КИНОШКИНО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinoshkino.jpg" tvg-id="7",КИНОШКИНО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kinoshkino_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/mirkino.png" tvg-id="no_epg_cinema",МИРКИНО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/mirkino.png" tvg-id="7",МИРКИНО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/ncd_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kh-tv.png" tvg-id="no_epg_cinema",Х-TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kh-tv.png" tvg-id="7",Х-TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/durkalive_live
 
@@ -1541,43 +1541,43 @@ https://cityeden.catcast.tv/content/45268/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cityeden.catcast.tv/content/41333/index.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinobajt.jpg" tvg-id="no_epg_cinema",KINOБАЙТ-ЛУЧШИЕ фильмы
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/kinobajt.jpg" tvg-id="7",KINOБАЙТ-ЛУЧШИЕ фильмы
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/moviebytes_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KURT_TV.png" tvg-id="no_epg_cinema",KURT TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/KURT_TV.png" tvg-id="7",KURT TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/_kurt_tv__live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/film4khdLIVE.png" tvg-id="no_epg_cinema",film4khdLIVE
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/film4khdLIVE.png" tvg-id="7",film4khdLIVE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/film4khdclub_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="no_epg_cinema",IPTVPLAY ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ HD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="7",IPTVPLAY ВЕЛИКАЯ ОТЕЧЕСТВЕННАЯ HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://5.188.158.65:4040/IPTVPLAYVOV.tv/video.m3u8?token=lqRGka5-YwwqF0
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="no_epg_cinema",IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="7",IPTVPLAY ДЕСЯТОЕ КОРОЛЕВСТВО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://5.188.158.65:4040/IPTVPLAY10KOROLEVSTVO.tv/video.m3u8?token=lqRGka5-YwwqF0
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="no_epg_cinema",IPTVPLAY ИНТЕРНЫ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="7",IPTVPLAY ИНТЕРНЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://5.188.158.65:4040/IPTVPLAYINTERNY.tv/video.m3u8?token=lqRGka5-YwwqF0
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="no_epg_cinema",IPTVPLAY МУЛЬТСКАЗКИ HD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="7",IPTVPLAY МУЛЬТСКАЗКИ HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://5.188.158.65:4040/IPTVPLAYMultSkazki.tv/video.m3u8?token=lqRGka5-YwwqF0
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="no_epg_cinema",IPTVPLAY ПАМЯТЬ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="7",IPTVPLAY ПАМЯТЬ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://5.188.158.65:4040/IPTVPLAYPAMYAT.tv/video.m3u8?token=lqRGka5-YwwqF0
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="no_epg_cinema",IPTVPLAY УЖАСТИК
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="7",IPTVPLAY УЖАСТИК
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://5.188.158.65:4040/IPTVPLAYUZHASTIK.tv/video.m3u8?token=lqRGka5-YwwqF0
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="no_epg_cinema",IPTVPLAY ФАНТАСТИКА
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/iptvplay.png" tvg-id="7",IPTVPLAY ФАНТАСТИКА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://5.188.158.65:4040/IPTVPLAYFANTASTIKA.tv/video.m3u8?token=lqRGka5-YwwqF0
 
@@ -1621,107 +1621,107 @@ https://stream.smotrim.ru/hls3/fasttv09/playlist_3.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Nevskiy.png" tvg-id="no_epg_cinema",НТВ. НЕВСКИЙ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Nevskiy.png" tvg-id="8",НТВ. НЕВСКИЙ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Nevskiy/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/1otdel.png" tvg-id="no_epg_cinema",НТВ. ПЕРВЫЙ ОТДЕЛ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/1otdel.png" tvg-id="8",НТВ. ПЕРВЫЙ ОТДЕЛ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Perviy_otdel/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Pes.png" tvg-id="no_epg_cinema",НТВ. ПЕС
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Pes.png" tvg-id="8",НТВ. ПЕС
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Skoraya.png" tvg-id="no_epg_cinema",НТВ. СКОРАЯ ПОМОЩЬ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Skoraya.png" tvg-id="8",НТВ. СКОРАЯ ПОМОЩЬ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Shef.png" tvg-id="no_epg_cinema",НТВ. ШЕФ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Shef.png" tvg-id="8",НТВ. ШЕФ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Shef/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Balabol.png" tvg-id="no_epg_cinema",НТВ. БАЛАБОЛ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Balabol.png" tvg-id="8",НТВ. БАЛАБОЛ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/Balabol/tracks-v1a1/rewind-240.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/5minut.png" tvg-id="no_epg_cinema",НТВ. ПЯТЬ МИНУТ ТИШИНЫ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/5minut.png" tvg-id="8",НТВ. ПЯТЬ МИНУТ ТИШИНЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/5_minut_tishiny/tracks-v1a1/rewind-240.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Sledstvie.png" tvg-id="no_epg_cinema",НТВ. СЛЕДСТВИЕ ВЕЛИ...
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/Sledstvie.png" tvg-id="8",НТВ. СЛЕДСТВИЕ ВЕЛИ...
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/SvoyaIgra.png" tvg-id="no_epg_cinema",НТВ. СВОЯ ИГРА
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo2/SvoyaIgra.png" ,НТВ. СВОЯ ИГРА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-dvr.ntv.ru/svoya_igra/tracks-v1a1/rewind-240.ts.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/iptv.mix.png" tvg-id="no_epg_cinema" ,GOODGAME - KONTA_TV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/iptv.mix.png" tvg-id="7" ,GOODGAME - KONTA_TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/223614.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-SELECAOTV1.png" tvg-id="no_epg_cinema" ,GOODGAME - SELECAOTV1
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-SELECAOTV1.png" tvg-id="7" ,GOODGAME - SELECAOTV1
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/163253.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-SELECAOTV2.png" tvg-id="no_epg_cinema" ,GOODGAME - SELECAOTV2
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-SELECAOTV2.png" tvg-id="7" ,GOODGAME - SELECAOTV2
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/157269.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/goodgame-vhs_kino.png" tvg-id="no_epg_cinema" ,GOODGAME - VHS КИНО
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/goodgame-vhs_kino.png" tvg-id="7" ,GOODGAME - VHS КИНО
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/218531.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-MOVIE_TOPER.png" tvg-id="no_epg_cinema" ,GOODGAME - MOVIE TOPER
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-MOVIE_TOPER.png" tvg-id="7" ,GOODGAME - MOVIE TOPER
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/214749.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-MR.ERROR_HQ.jpg" tvg-id="no_epg_cinema" ,GOODGAME - MR.ERROR HQ
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-MR.ERROR_HQ.jpg" tvg-id="7" ,GOODGAME - MR.ERROR HQ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/189082.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/goodgame-chertv_zaruba_kinomix.png" tvg-id="no_epg_cinema" ,GOODGAME - CHERTV ЗАРУБА + KINOMIX
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/goodgame-chertv_zaruba_kinomix.png" tvg-id="7" ,GOODGAME - CHERTV ЗАРУБА + KINOMIX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/220491.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-WEXILON.png" tvg-id="no_epg_cinema" ,GOODGAME - WEXILON
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-WEXILON.png" tvg-id="7" ,GOODGAME - WEXILON
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/219534.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-WEXILON1.png" tvg-id="no_epg_cinema" ,GOODGAME - WEXILON1
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-WEXILON1.png" tvg-id="7" ,GOODGAME - WEXILON1
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/222907.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-DREAKINGDAD.jpg" tvg-id="no_epg_cinema" ,GOODGAME - DREAKINGDAD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-DREAKINGDAD.jpg" tvg-id="7" ,GOODGAME - DREAKINGDAD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/219817.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-TV_SERIES.png" tvg-id="no_epg_cinema" ,GOODGAME - TV SERIES
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-TV_SERIES.png" tvg-id="8" ,GOODGAME - TV SERIES
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/186021.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-DISNEY_XD.png" tvg-id="no_epg_cinema" ,GOODGAME - DISNEY XD
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-DISNEY_XD.png" tvg-id="1" ,GOODGAME - DISNEY XD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/222530.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-TOCOXOJ361.png" tvg-id="no_epg_cinema" ,GOODGAME - TOCOXOJ361
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-TOCOXOJ361.png" tvg-id="7" ,GOODGAME - TOCOXOJ361
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/218475.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-TYTYTV.png" tvg-id="no_epg_cinema" ,GOODGAME - TYTYTV
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-TYTYTV.png" tvg-id="7" ,GOODGAME - TYTYTV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/206510.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-X2NERON.png" tvg-id="no_epg_cinema" ,GOODGAME - X2NERON
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-X2NERON.png" tvg-id="7" ,GOODGAME - X2NERON
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/3592.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/goodgame-videokasseta_vhs.png" tvg-id="no_epg_cinema" ,GOODGAME - ВИДЕОКАССЕТА VHS
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/goodgame-videokasseta_vhs.png" tvg-id="7" ,GOODGAME - ВИДЕОКАССЕТА VHS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/176975.m3u8
 
-#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-KPOT666NETOT.png" tvg-id="no_epg_cinema" ,GOODGAME - KPOT666NETOT
+#EXTINF:0 group-title="КИНОЗАЛЫ" tvg-logo="https://zsv.ucoz.net/GoodGame/GOODGAME-KPOT666NETOT.png" tvg-id="7" ,GOODGAME - KPOT666NETOT
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/207482.m3u8
 
@@ -2219,103 +2219,103 @@ https://bl.rutube.ru/livestream/3d049e88a9b8dc64f4654d712e252d2c/index.m3u8?s=Zm
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2_7/variant.m3u8?version=2
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV1.png" tvg-id="no_epg_mult",CARTOON HEAD TV 1
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV1.png" tvg-id="1",CARTOON HEAD TV 1
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd199.okcdn.ru/playback/13508853902259?stkn=sCzWr7_00CelDfuiAhev9Uqe8WKfnXTOzDQ8Lgj6ARgwc6phRiz-pt6i-Yq1NpX8dGGiG28Nd3AA&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV2.png" tvg-id="no_epg_mult",CARTOON HEAD TV 2
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV2.png" tvg-id="1",CARTOON HEAD TV 2
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd60.okcdn.ru/playback/14060848557054?stkn=dPIS_1oqnIEuzshSCF2n-I2rHMWJtuaV8ynjujqQMHN_46y8TxiDA_05tyxY8AemFYcGW7XPvCBu&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV3.png" tvg-id="no_epg_mult",CARTOON HEAD TV 3
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV3.png" tvg-id="1",CARTOON HEAD TV 3
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd273.okcdn.ru/playback/14089189272383?stkn=FierR1aDJ6pcyhqVXA4WKVG_BqWJxBtMjpC3mM3sm9OwX5xhiGISnr92bFW_SHVWflKj1-UnZbEG&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV4.png" tvg-id="no_epg_mult",CARTOON HEAD TV 4
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV4.png" tvg-id="1",CARTOON HEAD TV 4
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd278.okcdn.ru/playback/13474169039795?stkn=teYFrlCUVUJIuLZBKQ1ImcQWv_fDnIhMXd5HG4rWpAxwu6JoihJenTZ1DOmwOyyp9gA3ALXtyP7K&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV5.png" tvg-id="no_epg_mult",CARTOON HEAD TV 5
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV5.png" tvg-id="1",CARTOON HEAD TV 5
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd254.okcdn.ru/playback/13579930184561?stkn=ZNzANBd1DgzBAnlORAm2BoUCCTtMVMrjyruaxwiXSoeOvZXk9ciYjkgomnoAjIshsv2j7U6rfJhC&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV4.png" tvg-id="no_epg_mult",CARTOON HEAD TV 6
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV4.png" tvg-id="1",CARTOON HEAD TV 6
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd216.okcdn.ru/playback/14643073526732?stkn=8Z3zoYCi6eAwQHIui4O0TiR_yaQkdAjULmZMEFci0oIV9mntNdEiR7RXE2XOnt6T7KgUysDCWLAZ&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV4.png" tvg-id="no_epg_mult",CARTOON HEAD TV 7
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV4.png" tvg-id="1",CARTOON HEAD TV 7
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd244.okcdn.ru/playback/14261855857452?stkn=bd-7IN0MylhlmR7LPl1fHpOLGnPG-eb7wSGWlrGFRNPd7sfZxbM3Xu_5Zo_aqk12XVDSMj3AQief&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV3.png" tvg-id="no_epg_mult",CARTOON HEAD TV ПОЛНОМЕТРАЖКИ!
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Cartoon_Head_TV3.png" tvg-id="1",CARTOON HEAD TV ПОЛНОМЕТРАЖКИ!
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd62.okcdn.ru/playback/15605286185795?stkn=0BfhzaS79rBPIuIp3ITDJ69MiJyoRjR4EFbewyaQ3Mgc8XQQP1HrUXEHAegtQLK3Wqxjdr4ma7JT&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo/Futurama.png" tvg-id="no_epg_mult",FUTURAMA
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo/Futurama.png" tvg-id="1",FUTURAMA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd80.okcdn.ru/playback/9231228939170?stkn=uFv9-KNKZdHPR_25KX-aJxQWzQScl0lMDt7lIp3XdMBfKiZ_ef4ux87TNStrYusKJOqLIMnt3_w&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/MR.ERROR_HQ.jpg" tvg-id="no_epg_mult",MR.ERROR HQ
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/MR.ERROR_HQ.jpg" tvg-id="1",MR.ERROR HQ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://assimilator.tv/uploads/MrErrorHQ.m3u8
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo/Simpsons.png" tvg-id="no_epg_mult",СИМПСОНЫ
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo/Simpsons.png" tvg-id="1",СИМПСОНЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://hls.goodgame.ru/hls/189082.m3u8
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Play_4_Fun.png" tvg-id="no_epg_mult",PLAY 4 FUN
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Play_4_Fun.png" tvg-id="1",PLAY 4 FUN
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/play4fun_live
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/grislytoe.png" tvg-id="no_epg_mult",GRISLYTOE
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/grislytoe.png" tvg-id="1",GRISLYTOE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/grislytoe_live
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Kycman.png" tvg-id="no_epg_cinema" ,KYCMAN
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/Kycman.png" tvg-id="7" ,KYCMAN
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/kycman_live
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo2/SouthPark.png" tvg-id="no_epg_mult",ЮЖНЫЙ ПАРК
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo2/SouthPark.png" tvg-id="1",ЮЖНЫЙ ПАРК
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd8.okcdn.ru/playback/8993430186980?stkn=GGhSqZR-fwCnth4Qgp6V-8FWRYYkNgobKIyP4bDf_-mgfVTkXTdS41qOtuNnVfkvBf_6a3g29ec&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kigHill.png" tvg-id="no_epg_mult",ЦАРЬ ГОРЫ
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/kigHill.png" tvg-id="1",ЦАРЬ ГОРЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd161.okcdn.ru/playback/15351150160784?stkn=mC5ByExAKVvC96-OuxLXDxyKmKG7Kt9--YIZVoYeCJ9dODsi0i9c6fzuto0Y8nwVTqKa221OJK-o&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo2/familyGuy.png" tvg-id="no_epg_mult",ГРИФФИНЫ
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo2/familyGuy.png" tvg-id="1",ГРИФФИНЫ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd230.okcdn.ru/playback/8134416411520?stkn=2NGXWooIibYkQMyZvKLVJizfC-RjA4Q9-KGsN4Dzkm8wTkCZ5Z3J329VaVSBrsTpqctjj27WPNU&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo2/RickAndMorty.png" tvg-id="no_epg_mult",РИК И МОРТИ
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo2/RickAndMorty.png" tvg-id="1",РИК И МОРТИ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd228.okcdn.ru/playback/10137229994917?stkn=uF-qcmEstFzJRTk2k_pZQ1gq2MmP1WidLMkrmdavGcLp34x9bzBxhFHTQgs1Xg12RcMkQlS8LY4&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/AmerDad.png" tvg-id="no_epg_mult",АМЕРИКАНСКИЙ ПАПАША
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/AmerDad.png" tvg-id="1",АМЕРИКАНСКИЙ ПАПАША
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd231.okcdn.ru/playback/11465359305707?stkn=PIUE3dny2C4QQdgvRp723G_f32wBapMamWluh88g4eznQpqC_odKQvtAaQfbyQGzH5ahLjWN68yQ&uid=0&sp=uid,sp&sig=vlibqm4nyu&fromCache=1
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/mult247.png" tvg-id="no_epg_mult" ,МУЛЬТФИЛЬМЫ 24 НА 7
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/mult247.png" tvg-id="1" ,МУЛЬТФИЛЬМЫ 24 НА 7
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/mezontrop_live
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/mr.bean.png" tvg-id="no_epg_mult",Mr.Bean CARTOON HD
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/mr.bean.png" tvg-id="1",Mr.Bean CARTOON HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=x2-KvlIlDO7JTvW9rPHDVA&e=2066519767&scheme=https
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/mr.bean.png" tvg-id="no_epg_mult",MR.BEAN CARTOON
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Logo3/mr.bean.png" tvg-id="1",MR.BEAN CARTOON
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/0e9e44725d5d5ab7ee92c10b40215419/index.m3u8?s=dOtjvWnzxfeawsMHtWPrZA&e=2069285055&scheme=https
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Big_Bug_Bunny.png" tvg-id="no_epg_mult",BIG BUG BUNNY
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/Big_Bug_Bunny.png" tvg-id="1",BIG BUG BUNNY
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://video1.getstreamhosting.com:1936/8006/8006/playlist.m3u8
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/animach.png" tvg-id="no_epg_mult",АНИМАЧ
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/animach.png" tvg-id="1",АНИМАЧ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/b3019a8983105f5e33f038246f860c32/index.m3u8?s=jXdYsBZsvuYTEB_LH1zrYA&e=2090766555&scheme=https
 
-#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/nashe_anime.png" tvg-id="no_epg_mult",НАШЕ АНИМЕ
+#EXTINF:0 group-title="НЕ ДЕТСКИЕ МУЛЬТЫ" tvg-logo="https://zsv.ucoz.net/nashe_anime.png" tvg-id="1",НАШЕ АНИМЕ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=WGYNwcUTFORJ8ngmVs9KVQ&e=2089139690&scheme=https
 
@@ -2323,27 +2323,27 @@ https://bl.rutube.ru/livestream/ec5267347fa50d03edba227906eba679/index.m3u8?s=WG
 
 
 
-#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/multimejshn.png" tvg-id="no_epg_mult",МУЛЬТИМЕЙШН
+#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/multimejshn.png" tvg-id="1",МУЛЬТИМЕЙШН
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=o3CrbphtgNLu6Wqwfp9jOg&e=2088683165&scheme=https
 
-#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo2/niknik.png" tvg-id="no_epg_mult",NIKNIK-TV
+#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo2/niknik.png" tvg-id="1",NIKNIK-TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 rtmp://vkvsd51.okcdn.ru/playback/9747990391627?stkn=F8e6nFzL9oOzipSsxvG4GPfqzYEqKSUg8JFhCLunA6R6JbHG9P92oZiAZkgVnVmWQm_xueQU9pk&uid=0&sp=uid,sp&sig=vlibqm4nyu
 
-#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo2/kluchayka.png" tvg-id="no_epg_mult",КЛЮЧАЙКА
+#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo2/kluchayka.png" tvg-id="1",КЛЮЧАЙКА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/ed497bdb28846536f3928849f8f7e469/index.m3u8?s=8hKIWF5Ng40B0-kW7qvWBA&e=2070122249&scheme=https
 
-#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo2/JTX.png" tvg-id="no_epg_mult",JTX ONLINE
+#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo2/JTX.png" tvg-id="1",JTX ONLINE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://live.jtx-online.ru/memfs/e30ea533-4abf-4a88-91bc-73744ecfd06f.m3u8
 
-#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo/ChipAndDale.png" tvg-id="no_epg_mult",ЧИП И ДЕЙЛ
+#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo/ChipAndDale.png" tvg-id="1",ЧИП И ДЕЙЛ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://194.26.229.213/chip-n-dale-rescue-rangers/index.m3u8
 
-#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo/NuPogodi.png" tvg-id="no_epg_mult" ,НУ ПОГОДИ!
+#EXTINF:0 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/Logo/NuPogodi.png" tvg-id="1" ,НУ ПОГОДИ!
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://194.26.229.213/souzmultfilm/index.m3u8
 
@@ -2379,19 +2379,19 @@ http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
 
-#EXTINF:-1 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/cartoons_vhs-ka.png" tvg-id="no_epg_mult",CARTOONS VHS-КА
+#EXTINF:-1 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/cartoons_vhs-ka.png" tvg-id="1",CARTOONS VHS-КА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/myvhs_live
 
-#EXTINF:-1 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/multach.png" tvg-id="no_epg_mult",МУЛЬТАЧ
+#EXTINF:-1 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/multach.png" tvg-id="1",МУЛЬТАЧ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/76de13007ff82a001f786f148e9fd39a/index.m3u8?s=FeilP_uE31vB-YABWYMvhQ&e=2089743866&scheme=https
 
-#EXTINF:-1 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/volk_i_zajac.png" tvg-id="no_epg_mult",ВОЛК И ЗАЯЦ
+#EXTINF:-1 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/volk_i_zajac.png" tvg-id="1",ВОЛК И ЗАЯЦ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://sirius.movify.tv/VilksUnZakis_Mpeg4/video.m3u8
 
-#EXTINF:-1 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/multatashechki.png" tvg-id="no_epg_mult",МУЛЬТАТАШЕЧКИ
+#EXTINF:-1 group-title="ДЕТСКИЕ" tvg-logo="https://zsv.ucoz.net/multatashechki.png" tvg-id="1",МУЛЬТАТАШЕЧКИ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=dG4WVnSTsODLa_bikdTiEQ&e=2092484367&scheme=https
 
@@ -2424,11 +2424,11 @@ http://kinowalk.hopto.org/vb_edh90sanddh90s_live
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/technodancemusic_live
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/RetroMusic.png" tvg-id="no_epg_music",RETROMUSIC
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/RetroMusic.png" tvg-id="2",RETROMUSIC
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/retromus_live
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/OldClip.png" tvg-id="no_epg_music",OLDCLIP TV
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/OldClip.png" tvg-id="2",OLDCLIP TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/oldclip_live
 
@@ -2464,15 +2464,15 @@ https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=DM
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/f712ae5ff3db23ec09b3674133d44daa/index.m3u8?s=FMe6GGKrDGEuVDNYRmuK4g&e=2069285079&scheme=https
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo/Dance80.png" tvg-id="no_epg_music" ,DANCEHITS80
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo/Dance80.png" tvg-id="2" ,DANCEHITS80
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://dancehits80.denvs.ru:8080/index.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo/TheVoice.png" tvg-id="no_epg_music" ,THE VOICE
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo/TheVoice.png" tvg-id="2" ,THE VOICE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bss1.neterra.tv/thevoice/thevoice.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Logo/KroneHit.png" tvg-id="no_epg_music" ,KRONEHIT TV
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Logo/KroneHit.png" tvg-id="2" ,KRONEHIT TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 
@@ -2504,27 +2504,27 @@ http://str2.iptvhd.ru:8080/Bridge_TV_HD/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rpn.bozztv.com/gusa/gusa-hotrock/tracks-v1a1/index.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo/ChdTV.png" tvg-id="no_epg_music" ,CHD-TV RU ROCK HD
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo/ChdTV.png" tvg-id="2" ,CHD-TV RU ROCK HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://194.26.229.213/chdtv_ru_rock/index.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo/ChdTV.png" tvg-id="no_epg_music" ,CHD-TV ROCK HD
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo/ChdTV.png" tvg-id="2" ,CHD-TV ROCK HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://194.26.229.213/chdtv_rock/index.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://rockcrysoul.ucoz.ru/img/Rockit.png" tvg-id="no_epg_music" ,ROCK TV BR
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://rockcrysoul.ucoz.ru/img/Rockit.png" tvg-id="2" ,ROCK TV BR
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://video03.logicahost.com.br/tvrockhd/tvrockhd/chunklist_w1624224756.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo2/RockTV2.png" tvg-id="no_epg_music",ROCK TV RO
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo2/RockTV2.png" tvg-id="2",ROCK TV RO
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb_output_0.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo2/RockTV2.png" tvg-id="no_epg_music",ROCK TV RO
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/Logo2/RockTV2.png" tvg-id="2",ROCK TV RO
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://tv.broadcasting.ro/rocktv/85c83a80-4f71-4f2d-a8d6-43f676896bcb.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://rockcrysoul.ucoz.ru/img/Rockit.png" tvg-id="no_epg_music" ,ROCK MUSIC
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://rockcrysoul.ucoz.ru/img/Rockit.png" tvg-id="2" ,ROCK MUSIC
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rpn3.bozztv.com/dvrfl07/ushba-m2/tracks-v1a1/mono.m3u8
 
@@ -2536,51 +2536,51 @@ http://77.232.131.211/O2TV/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://195.26.83.96:7006/play/1/index.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/SANSEY_RU.jpg" tvg-id="no_epg_music" ,SANSEY_RU
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/SANSEY_RU.jpg" tvg-id="2" ,SANSEY_RU
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/sansey_ru_live
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/CZM_Music.png" tvg-id="no_epg_music" ,CZM MUSIC
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/CZM_Music.png" tvg-id="2" ,CZM MUSIC
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/czmmusic_live
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/bstmsc.png" tvg-id="no_epg_music" ,BSTMSC
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/bstmsc.png" tvg-id="2" ,BSTMSC
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/bstmsc_live
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/MP4_collection.jpg" tvg-id="no_epg_music" ,MP4 COLLECTION
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/MP4_collection.jpg" tvg-id="2" ,MP4 COLLECTION
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/mp4_collection_live
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/LoveSongs.png" tvg-id="no_epg_music" ,ПЕСНИ О ЛЮБВИ
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/LoveSongs.png" tvg-id="2" ,ПЕСНИ О ЛЮБВИ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/meteor_live
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/NZTV.jpg" tvg-id="no_epg_music" ,NZTV
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/NZTV.jpg" tvg-id="2" ,NZTV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/nztv_live
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="no_epg_music" ,RECORD MEGAMIX
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="2" ,RECORD MEGAMIX
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=79MEqCa8Zeo17p7hzT2DQA&e=2069285078&scheme=https
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="no_epg_music" ,RECORD MEGAMIX SD
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="2" ,RECORD MEGAMIX SD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/60b73481dcc9880850f22690142c8d17/index.m3u8?s=CrIfvudR50Vl4NEnBnKtqg&e=2070450962&scheme=https
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="no_epg_music" ,RECORD RUSSIAN HITS
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="2" ,RECORD RUSSIAN HITS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/b5f4e1d43e11888455a0a66f0872e77b/index.m3u8?s=f_Tp4L4xpFsqimZ9A8IV1g&e=2069285078&scheme=https
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="no_epg_music" ,RECORD TRANCE
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="2" ,RECORD TRANCE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=T2JjanAsAPF8zSAff89ypQ&e=2069285078&scheme=https
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="no_epg_music" ,RECORD TRANCE HD
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="2" ,RECORD TRANCE HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/26aeb9043f519687846255556ee891aa/index.m3u8?s=aHNxtrPeXybDh_232K_e5g&e=2070450962&scheme=https
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="no_epg_music" ,RECORD СУПЕРДИСКОТЕКА 90Х
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ"  tvg-logo="https://zsv.ucoz.net/Record.png" tvg-id="2" ,RECORD СУПЕРДИСКОТЕКА 90Х
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/351f0e84a7db69a73658bbf61debcf62/index.m3u8?s=8sCSCJvYzF820CD1bJAOUA&e=2069285078&scheme=https
 
@@ -2596,15 +2596,15 @@ https://uiptv.do.am/1ufc/602079679/playlist.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://46.32.176.50/muztv/index.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="http://epg.one/img2/11899.png" tvg-id="no_epg_music",MCM TOP HD FR
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="http://epg.one/img2/11899.png" tvg-id="2",MCM TOP HD FR
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://46.32.176.50/mcmtop/index.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/HIP_HOP_TV.png" tvg-id="no_epg_music",HIP HOP TV
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/HIP_HOP_TV.png" tvg-id="2",HIP HOP TV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://k4.usastreams.com/festivatelevision/HiHop/media.m3u8
 
-#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/kiber-ded.jpg" tvg-id="no_epg_music",КИБЕР-ДЕД
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="https://zsv.ucoz.net/kiber-ded.jpg" tvg-id="2",КИБЕР-ДЕД
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://hls.goodgame.ru/hls/218490.m3u8
 
@@ -8067,83 +8067,83 @@ https://webtvstream.bhtelecom.ba/pink_erotic7.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://webtvstream.bhtelecom.ba/pink_erotic8.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3219.png",ROUGH
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3219.png",ROUGH
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/rough.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="https://zsv.ucoz.net/Logo/mycamtv.png",BLONDE
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="https://zsv.ucoz.net/Logo/mycamtv.png",BLONDE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/blonde.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3136.png",ANAL
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3136.png",ANAL
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/anal.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3200.png",Live Cams
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3200.png",Live Cams
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/livecams.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3220.png",RUSSIAN
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3220.png",RUSSIAN
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/russian.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3226.png",THREESOME
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3226.png",THREESOME
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/threesome.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3188.png",HARDCORE
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3188.png",HARDCORE
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/hardcore.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3225.png",TEEN
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3225.png",TEEN
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/teen.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3149.png",BLOWJOB
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3149.png",BLOWJOB
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/blowjob.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3213.png",POV
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3213.png",POV
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/pov.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3195.png",LATINA
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3195.png",LATINA
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/latina.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3193.png",INTERRACIAL
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3193.png",INTERRACIAL
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/interracial.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3144.png",BIG ASS
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3144.png",BIG ASS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/bigass.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3182.png",FETISH
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3182.png",FETISH
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/fetish.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3146.png",BIG TITS
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3146.png",BIG TITS
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://live.redtraffic.xyz/bigtits.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3145.png",BIG DICK
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3145.png",BIG DICK
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/bigdick.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3203.png",MILF
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3203.png",MILF
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/milf.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3212.png",PORNSTAR
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3212.png",PORNSTAR
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/pornstar.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3197.png",LESBIAN
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3197.png",LESBIAN
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://cdn.adultiptv.net/lesbian.m3u8
 
-#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="no_epg_xxx" tvg-logo="http://epg.one/img2/3157.png",CUCKOLD
+#EXTINF:-1 group-title="ВЗРОСЛЫЕ 18+" tvg-id="6" tvg-logo="http://epg.one/img2/3157.png",CUCKOLD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://live.redtraffic.xyz/cuckold.m3u8
 
