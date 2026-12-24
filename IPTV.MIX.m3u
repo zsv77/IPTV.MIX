@@ -2637,11 +2637,11 @@ https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://zsv.ucoz.net/Logo2/1Resp.png" group-title="РЕГИОНАЛЬНЫЕ", ПЕРВЫЙ РЕСПУБЛИКАНСКИЙ | ДНР
+#EXTINF:-1 tvg-logo="https://zsv.ucoz.net/pervyj_respublikanskij-dnr.png" group-title="РЕГИОНАЛЬНЫЕ" tvg-id="ПЕРВЫЙ РЕСПУБЛИКАНСКИЙ КАНАЛ", ПЕРВЫЙ РЕСПУБЛИКАНСКИЙ (ДНР)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
 
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  group-title="РЕГИОНАЛЬНЫЕ" tvg-logo="https://epg.iptvx.one/picons/10-rentv.png" tvg-id="10-rentv",10 КАНАЛ | САРАНСК
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  group-title="РЕГИОНАЛЬНЫЕ" tvg-logo="https://epg.iptvx.one/picons/10-rentv.png" tvg-id="10-rentv",10 КАНАЛ (САРАНСК)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R02_10CHENAL/variant.m3u8
 
