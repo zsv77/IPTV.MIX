@@ -268,6 +268,8 @@ http://cdn-01.bonus-tv.ru/tvm_edge/tracks-v1a1/index.m3u8
 
 
 
+
+
 #EXTINF:0 group-title="НОВОСТИ И ПОЛИТИКА"  tvg-logo="http://epg.one/img2/1683.png" tvg-name="Россия 24",РОССИЯ 24 (СМОЛЕНСК)
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-ct-smol-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_SMOL_ROSSIA24/variant.m3u8
@@ -300,9 +302,9 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/trac
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_KANAL78/variant.m3u8
 
-#EXTINF:0 group-title="НОВОСТИ И ПОЛИТИКА"  tvg-logo="https://epg.iptvx.one/picons/krym24.png" tvg-id="Крым 24",КРЫМ 24
+#EXTINF:0 group-title="НОВОСТИ И ПОЛИТИКА"  tvg-logo="https://epg.iptvx.one/picons/krym24.png" tvg-id="Крым 24",КРЫМ 24 HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
-https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
+https://bl.rutube.ru/livestream/cf71a03fba2c98f47a539e0e39b9d333/index.m3u8?s=EqQaH_3witgUEM1LPdw6GA&e=2098014347&scheme=https
 
 #EXTINF:0 group-title="НОВОСТИ И ПОЛИТИКА" tvg-logo="https://epg.iptvx.one/picons/simfer24.png" tvg-id="СИМФЕРОПОЛЬ 24",СИМФЕРОПОЛЬ 24 HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
@@ -360,6 +362,18 @@ http://176.113.48.221:8986/45
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://vod.tuva.ru/rusroman/index.m3u8
 
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/401.png",РУССКИЙ РОМАН
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://tv.ttk.mx:9085
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/53.png",РУССКИЙ ИЛЛЮЗИОН
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://tv.ttk.mx:9027
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/3357.png",МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/518.png",НСТ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://vod.tuva.ru/nst/index.m3u8
@@ -384,9 +398,25 @@ http://88.218.242.237:8001/Suspense_HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://88.218.242.237:8001/DetectiveJam_HD
 
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2493.png",КИНОУЖАС
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://tv.ttk.mx:9193
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1584.png",МУЖСКОЕ КИНО
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/485.png",НАШЕ НОВОЕ КИНО
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
+
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2407.png",КИНОМАН
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://88.218.242.237:8001/kinoman
+
+#EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1037.png",КИНО ТВ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://vod.tuva.ru/kinotv/index.m3u8
 
 #EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="https://zsv.ucoz.net/kinozhelezo_hd.png",КИНОЖЕЛЕЗО HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
@@ -400,9 +430,17 @@ https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=3-
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=ix0NUYiM353oJ7eEIovyVA&e=2066519843&scheme=https
 
+#EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/1031.png",FX
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=BLvXYaPDth-bsQAQCwFajg&e=2098014315&scheme=https
+
 #EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="https://zsv.ucoz.net/Logo/kinosezon2.png",КИНОСЕЗОН
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+
+#EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2041.png",НТВ ХИТ
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://178.134.1.158:8081/ntvhit/index.m3u8
 
 #EXTINF:-1 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/11469.png",ПАТРИОТ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
@@ -427,6 +465,10 @@ http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 #EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/2174.png",ДОРАМА
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
+
+#EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" tvg-logo="http://epg.one/img2/309.png",ТВ 21
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://tv.ttk.mx:9067
 
 #EXTINF:0 group-title="ФИЛЬМЫ И СЕРИАЛЫ" ,КИНОМЕНЮ HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
@@ -2196,6 +2238,10 @@ http://cdn-01.bonus-tv.ru/tntmusic/tracks-v1a1/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
 
+#EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="http://epg.one/img2/715.png",МУЗЫКА ПЕРВОГО
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://tv.ttk.mx:9078
+
 #EXTINF:0 group-title="МУЗЫКАЛЬНЫЕ" tvg-logo="http://epg.one/img2/4037.png",1HD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://176.118.197.101/1HD/index.m3u8
@@ -2467,7 +2513,9 @@ http://195.26.83.96:7007/play/11/index.m3u8
 
 
 
-
+#EXTINF:0 group-title="ЖЕНСКИЕ" tvg-logo="http://epg.one/img2/7614.png",ЕДА
+#EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
+http://88.218.242.237:8001/eda
 
 #EXTINF:0 group-title="ЖЕНСКИЕ" tvg-logo="http://epg.one/img2/2298.png",ЗАГОРОДНАЯ ЖИЗНЬ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
@@ -2589,11 +2637,11 @@ https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://zsv.ucoz.net/Logo2/1Resp.png" group-title="РЕГИОНАЛЬНЫЕ", 1 РЕСПУБЛИКАНСКИЙ ДНР
+#EXTINF:-1 tvg-logo="https://zsv.ucoz.net/Logo2/1Resp.png" group-title="РЕГИОНАЛЬНЫЕ", ПЕРВЫЙ РЕСПУБЛИКАНСКИЙ | ДНР
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://streaming.televizor-24-tochka.ru/live/27.m3u8
 
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  group-title="РЕГИОНАЛЬНЫЕ" tvg-logo="https://epg.iptvx.one/picons/10-rentv.png" tvg-id="10-rentv",10 КАНАЛ (САРАНСК)
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}"  group-title="РЕГИОНАЛЬНЫЕ" tvg-logo="https://epg.iptvx.one/picons/10-rentv.png" tvg-id="10-rentv",10 КАНАЛ | САРАНСК
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-vlg-srnk-htlive.cdn.ngenix.net/hls/CH_R02_10CHENAL/variant.m3u8
 
@@ -2795,7 +2843,7 @@ http://iptv46.mcx-ix.ru:8077/atv/index.m3u8
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sib-uude-htlive.cdn.ngenix.net/hls/CH_R01_ATVMEDIA/variant.m3u8
 
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://zsv.ucoz.net/Logo2/atv.png" group-title="РЕГИОНАЛЬНЫЕ",АТВ-СТАВРОПОЛЬ
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-logo="https://zsv.ucoz.net/Logo2/atv.png" group-title="РЕГИОНАЛЬНЫЕ",АТВ СТАВРОПОЛЬ
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_STAVR_ATV/variant.m3u8
 
