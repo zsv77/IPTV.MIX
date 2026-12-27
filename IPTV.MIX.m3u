@@ -585,7 +585,7 @@ http://kinowalk.hopto.org/miiz90x_live
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/videoarsenal_live
 
-#EXTINF:0 group-title="КИНОЗАЛЫ"  tvg-logo="https://zsv.ucoz.net/malder_vsjo_tv.png" tvg-id="7",МАЛДЕР ВСЁ ТВ
+#EXTINF:0 group-title="КИНОЗАЛЫ"  tvg-logo="https://zsv.ucoz.net/oazis_tv_fhd.png" tvg-id="7",ОАЗИС TV FHD
 #EXTVLCOPT:http-user-agent=WINK/1.130.1 (AndroidTV/9) HlsWinkPlayer
 http://kinowalk.hopto.org/maldrvsetv_live
 
